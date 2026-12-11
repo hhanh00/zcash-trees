@@ -23,9 +23,9 @@ zip32 = "0.3"
 
 orchard = { git = "https://github.com/zcash-shielded-assets/orchard.git", rev = "9ffda1b912ab6070debd49304ccf660f3f373628" }
 sapling-crypto = { git = "https://github.com/zcash-shielded-assets/sapling-crypto.git", rev = "595a9aea7804951ada3a433e829e58661def9347" }
-zcash_encoding = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "feeba3d9fb3af6aa79679d024ea557c692ae351e" }
-zcash_protocol = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "feeba3d9fb3af6aa79679d024ea557c692ae351e", features = ["local-consensus"] }
-zcash_transparent = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "feeba3d9fb3af6aa79679d024ea557c692ae351e", features = ["transparent-inputs"] }
+zcash_encoding = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "6864b9dd83977216cd0497e1dda35dafd04a75c6" }
+zcash_protocol = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "6864b9dd83977216cd0497e1dda35dafd04a75c6", features = ["local-consensus"] }
+zcash_transparent = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "6864b9dd83977216cd0497e1dda35dafd04a75c6", features = ["transparent-inputs"] }
 
 incrementalmerkletree = {version = "0.9", optional = true}
 

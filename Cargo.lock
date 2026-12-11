@@ -1432,7 +1432,7 @@ dependencies = [
 [[package]]
 name = "zcash_encoding"
 version = "0.6.0-pre.0"
-source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=feeba3d9fb3af6aa79679d024ea557c692ae351e#feeba3d9fb3af6aa79679d024ea557c692ae351e"
+source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=6864b9dd83977216cd0497e1dda35dafd04a75c6#6864b9dd83977216cd0497e1dda35dafd04a75c6"
 dependencies = [
  "corez",
  "hex",
@@ -1454,7 +1454,7 @@ dependencies = [
 [[package]]
 name = "zcash_protocol"
 version = "0.12.0-pre.1"
-source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=feeba3d9fb3af6aa79679d024ea557c692ae351e#feeba3d9fb3af6aa79679d024ea557c692ae351e"
+source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=6864b9dd83977216cd0497e1dda35dafd04a75c6#6864b9dd83977216cd0497e1dda35dafd04a75c6"
 dependencies = [
  "corez",
  "document-features",
@@ -1489,7 +1489,7 @@ dependencies = [
 [[package]]
 name = "zcash_transparent"
 version = "0.13.0-pre.0"
-source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=feeba3d9fb3af6aa79679d024ea557c692ae351e#feeba3d9fb3af6aa79679d024ea557c692ae351e"
+source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=6864b9dd83977216cd0497e1dda35dafd04a75c6#6864b9dd83977216cd0497e1dda35dafd04a75c6"
 dependencies = [
  "bip32",
  "corez",
