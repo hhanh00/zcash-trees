@@ -825,6 +825,7 @@ checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 [[package]]
 name = "orchard"
 version = "0.17.0-pre.0"
+source = "git+https://github.com/zcash-shielded-assets/orchard.git?rev=9ffda1b912ab6070debd49304ccf660f3f373628#9ffda1b912ab6070debd49304ccf660f3f373628"
 dependencies = [
  "aes",
  "bitvec",
@@ -1082,6 +1083,7 @@ dependencies = [
 [[package]]
 name = "sapling-crypto"
 version = "0.10.0-pre.0"
+source = "git+https://github.com/zcash-shielded-assets/sapling-crypto.git?rev=595a9aea7804951ada3a433e829e58661def9347#595a9aea7804951ada3a433e829e58661def9347"
 dependencies = [
  "aes",
  "bellman",
@@ -1430,6 +1432,7 @@ dependencies = [
 [[package]]
 name = "zcash_encoding"
 version = "0.6.0-pre.0"
+source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=feeba3d9fb3af6aa79679d024ea557c692ae351e#feeba3d9fb3af6aa79679d024ea557c692ae351e"
 dependencies = [
  "corez",
  "hex",
@@ -1451,6 +1454,7 @@ dependencies = [
 [[package]]
 name = "zcash_protocol"
 version = "0.12.0-pre.1"
+source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=feeba3d9fb3af6aa79679d024ea557c692ae351e#feeba3d9fb3af6aa79679d024ea557c692ae351e"
 dependencies = [
  "corez",
  "document-features",
@@ -1485,6 +1489,7 @@ dependencies = [
 [[package]]
 name = "zcash_transparent"
 version = "0.13.0-pre.0"
+source = "git+https://github.com/zcash-shielded-assets/librustzcash.git?rev=feeba3d9fb3af6aa79679d024ea557c692ae351e#feeba3d9fb3af6aa79679d024ea557c692ae351e"
 dependencies = [
  "bip32",
  "corez",
