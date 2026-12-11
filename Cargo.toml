@@ -21,11 +21,11 @@ jubjub = "0.11"
 secp256k1 = "0.29"
 zip32 = "0.3"
 
-orchard = { git = "https://github.com/zcash-shielded-assets/orchard.git", rev = "60697dd60ecbc14c7d8953316cea479944e605b8" }
-sapling-crypto = { git = "https://github.com/zcash-shielded-assets/sapling-crypto.git", rev = "8f2e47e0d7a3db15507825f4c49a540779c6082e" }
-zcash_encoding = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "fb3b4de5c304d2f07b0d8bf96f87f0c8337c68d5" }
-zcash_protocol = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "fb3b4de5c304d2f07b0d8bf96f87f0c8337c68d5", features = ["local-consensus"] }
-zcash_transparent = { git = "https://github.com/zcash-shielded-assets/librustzcash.git", rev = "fb3b4de5c304d2f07b0d8bf96f87f0c8337c68d5", features = ["transparent-inputs"] }
+orchard = { path = "../orchard-nu8" }
+sapling-crypto = { path = "../sapling-crypto-nu8" }
+zcash_encoding = { path = "../librustzcash-nu8/components/zcash_encoding" }
+zcash_protocol = { path = "../librustzcash-nu8/components/zcash_protocol", features = ["local-consensus"] }
+zcash_transparent = { path = "../librustzcash-nu8/zcash_transparent", features = ["transparent-inputs"] }
 
 incrementalmerkletree = {version = "0.9", optional = true}
 
